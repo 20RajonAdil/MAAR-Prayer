@@ -84,11 +84,11 @@
         /* ---- Offline Qur'an panel ---- */
         .offline-panel { background:#0B0B0B; border:1px solid #2A2A2A; border-radius:20px; padding:18px 20px; margin-bottom:20px; }
         .offline-panel h3 { font-family:'Marcellus',Georgia,serif; font-weight:400; font-size:1.05rem; margin:0 0 2px; color:#FFFFFF; }
-        .offline-panel .op-sub { font-size:12px; color:#BDBDBD; margin:0 0 12px; }
+        .offline-panel .op-sub { font-size:12px; color:#FFFFFF; margin:0 0 12px; }
         .op-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; padding:12px 0; border-top:1px solid #2A2A2A; }
         .op-info { flex:1 1 240px; min-width:0; }
         .op-title { font-weight:600; font-size:14px; color:#FFFFFF; }
-        .op-status { font-size:12px; color:#BDBDBD; margin-top:2px; }
+        .op-status { font-size:12px; color:#FFFFFF; margin-top:2px; }
         .op-status.ok { color:#2DD4BF; font-weight:600; }
         .op-bar { height:6px; border-radius:999px; background:#1A1A1A; overflow:hidden; margin-top:8px; display:none; }
         .op-bar > i { display:block; height:100%; width:0; background:linear-gradient(90deg,#0F766E,#A9812E); transition:width .2s; }
@@ -97,7 +97,7 @@
         .op-btn.primary { background:#0F766E; color:#FFFFFF; border-color:#14B8A6; }
         .op-btn.danger { color:#9A3B2B; }
         .op-btn:disabled { opacity:.55; cursor:default; }
-        .op-foot { font-size:11px; color:#BDBDBD; margin-top:8px; }
+        .op-foot { font-size:11px; color:#FFFFFF; margin-top:8px; }
 
         /* Subtle "living" glow on the live countdown */
         #countdown-timer { animation: countdownGlow 3.2s ease-in-out infinite; }
@@ -305,20 +305,20 @@
         }
         .surah-card .ar { float: right; font-family: var(--arabic-font); color: #FFFFFF; font-size: 18px; }
         .surah-card .en { font-size: 13px; font-weight: 600; margin-top: 6px; color: #FFFFFF; }
-        .surah-card .meta { font-size: 11px; color: #D4D4D4; margin-top: 2px; }
+        .surah-card .meta { font-size: 11px; color: #FFFFFF; margin-top: 2px; }
 
         .reader { }
         .reader-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
         .reader-controls { display: flex; gap: 8px; flex-wrap: wrap; }
 
-        .reader-loading { text-align: center; padding: 40px 10px; color: #D4D4D4; }
+        .reader-loading { text-align: center; padding: 40px 10px; color: #FFFFFF; }
 
         .bismillah-banner {
             text-align: center; background: #0B2B29; border: 1px solid rgba(20,184,166,0.15);
             border-radius: 1rem; padding: 18px; margin-bottom: 16px;
         }
         .bismillah-banner .ar { font-family: var(--arabic-font); font-size: 26px; color: #2DD4BF; margin-bottom: 6px; }
-        .bismillah-banner .tr { font-size: 13px; color: #D4D4D4; }
+        .bismillah-banner .tr { font-size: 13px; color: #FFFFFF; }
 
         .ayah {
             background: #0B0B0B; border: 1px solid #2A2A2A; border-radius: 1rem;
@@ -333,11 +333,11 @@
         .ayah-actions { display: flex; gap: 6px; }
         .ayah-actions button {
             width: 30px; height: 30px; border-radius: 50%; border: 1px solid #2A2A2A; background: #000000;
-            color: #D4D4D4; cursor: pointer; font-size: 13px; transition: all 0.2s ease;
+            color: #FFFFFF; cursor: pointer; font-size: 13px; transition: all 0.2s ease;
         }
         .ayah-bookmark.active { color: #A9812E; border-color: #A9812E; background: #2A2210; }
         .ayah .ar { font-family: var(--arabic-font); font-size: 26px; line-height: 2.1; color: #FFFFFF; text-align: right; direction: rtl; margin-top: 6px; }
-        .ayah .tr { font-size: 14px; color: #D4D4D4; margin-top: 10px; line-height: 1.6; border-top: 1px solid #2A2A2A; padding-top: 10px; }
+        .ayah .tr { font-size: 14px; color: #FFFFFF; margin-top: 10px; line-height: 1.6; border-top: 1px solid #2A2A2A; padding-top: 10px; }
 
         .resume-banner {
             display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
@@ -345,15 +345,15 @@
             padding: 10px 18px; margin-bottom: 16px; cursor: pointer; font-size: 14px; color: #2DD4BF;
         }
 
-        .bm-empty { text-align: center; padding: 30px 10px; color: #D4D4D4; }
+        .bm-empty { text-align: center; padding: 30px 10px; color: #FFFFFF; }
         .bm-empty-icon { font-size: 26px; color: #A9812E; margin-bottom: 6px; }
         .bookmark-card { background: #0B0B0B; border: 1px solid #2A2A2A; border-radius: 1rem; padding: 14px 16px; margin-bottom: 10px; cursor: pointer; }
         .bookmark-card:hover { border-color: #A9812E; }
         .bm-meta { display: flex; justify-content: space-between; align-items: center; }
         .bm-label { font-size: 13px; font-weight: 600; color: #A9812E; }
-        .bm-delete { background: none; border: none; color: #D4D4D4; cursor: pointer; font-size: 13px; }
+        .bm-delete { background: none; border: none; color: #FFFFFF; cursor: pointer; font-size: 13px; }
         .bm-arabic { font-family: var(--arabic-font); font-size: 18px; text-align: right; direction: rtl; margin-top: 8px; color: #FFFFFF; }
-        .bm-text { font-size: 13px; color: #D4D4D4; margin-top: 6px; }
+        .bm-text { font-size: 13px; color: #FFFFFF; margin-top: 6px; }
 
         .qm-promo {
             display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
@@ -433,7 +433,7 @@
         .qibla-orient-rose span {
             position: absolute; left: 50%; top: 50%; width: 16px; margin-left: -8px; margin-top: -6px;
             text-align: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700;
-            font-size: 9px; color: #D4D4D4;
+            font-size: 9px; color: #FFFFFF;
         }
         .qibla-orient-rose span.qr-n { color: #B8622E; font-size: 10px; }
         .qibla-orient-rose::before {
@@ -548,10 +548,10 @@
 
         .qibla-info-block { margin-top: 14px; padding: 12px 14px; border-radius: 16px; border: 1px solid #2A2A2A; }
         .qibla-info-qibla { background: #2A2210; border-color: rgba(169,129,46,0.3); }
-        .qibla-info-label { font-size: 11px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase; color: #D4D4D4; }
+        .qibla-info-label { font-size: 11px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase; color: #FFFFFF; }
         .qibla-info-main { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; color: #FFFFFF; margin-top: 2px; }
-        .qibla-info-sub { font-size: 11px; color: #D4D4D4; margin-top: 2px; }
-        .qibla-location-line { margin-top: 10px; font-size: 11px; color: #D4D4D4; text-align: center; }
+        .qibla-info-sub { font-size: 11px; color: #FFFFFF; margin-top: 2px; }
+        .qibla-location-line { margin-top: 10px; font-size: 11px; color: #FFFFFF; text-align: center; }
         .qibla-accuracy-note {
             margin-top: 6px; font-size: 10.5px; color: #B8622E; text-align: center; line-height: 1.4;
         }
@@ -569,10 +569,10 @@
         .ay-top{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;margin:0 0 16px;}
         .ay-eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.18em;color:#A9812E;}
         .ay-line{width:18px;height:1px;background:#A9812E;display:inline-block;}
-        .ay-ref{font-size:12px;color:#D4D4D4;letter-spacing:.04em;}
+        .ay-ref{font-size:12px;color:#FFFFFF;letter-spacing:.04em;}
         #ay-body,.ay-center{position:relative;z-index:1;}
         .ay-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:clamp(23px,2.6vw,30px);line-height:2.1;color:#2DD4BF;margin:0 auto 12px;}
-        .ay-en{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(17px,1.7vw,20px);line-height:1.55;color:#D4D4D4;margin:0 auto 20px;padding-top:14px;border-top:1px solid #2A2A2A;}
+        .ay-en{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(17px,1.7vw,20px);line-height:1.55;color:#FFFFFF;margin:0 auto 20px;padding-top:14px;border-top:1px solid #2A2A2A;}
         .ay-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;}
         .ay-btn{display:inline-flex;align-items:center;gap:8px;font:500 13.5px Inter,sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:background-color .2s,transform .2s;}
         .ay-btn:hover{transform:translateY(-1px);}
@@ -583,8 +583,8 @@
         .ay-btn-brass:hover{background:rgba(169,129,46,.18);}
         .ay-btn-ghost{background:#fff;border-color:#2A2A2A;color:#FFFFFF;}
         .ay-btn-ghost:hover{background:#000000;}
-        .ay-msg{font-size:12.5px;color:#D4D4D4;width:100%;min-height:1em;}
-        .ay-center{padding:30px 10px;display:flex;flex-direction:column;align-items:center;gap:14px;font-size:14px;color:#D4D4D4;}
+        .ay-msg{font-size:12.5px;color:#FFFFFF;width:100%;min-height:1em;}
+        .ay-center{padding:30px 10px;display:flex;flex-direction:column;align-items:center;gap:14px;font-size:14px;color:#FFFFFF;}
         .ay-center[hidden],#ay-body[hidden]{display:none;}
         .ay-spinner{width:28px;height:28px;border-radius:50%;border:3px solid #2A2A2A;border-top-color:#14B8A6;animation:aySpin .8s linear infinite;}
         @keyframes aySpin{to{transform:rotate(360deg)}}
@@ -1000,7 +1000,7 @@
                     <p class="op-sub">Download while you're online, then read and listen anywhere with no internet.</p>
                     <div class="op-row">
                         <div class="op-info">
-                            <div class="op-title">Qur'an text <span style="font-weight:400;color:#BDBDBD;">(Arabic + <span id="opTransName">translation</span> + Arabic fonts)</span></div>
+                            <div class="op-title">Qur'an text <span style="font-weight:400;color:#FFFFFF;">(Arabic + <span id="opTransName">translation</span> + Arabic fonts)</span></div>
                             <div class="op-status" id="opTextStatus">Checking…</div>
                             <div class="op-bar" id="opTextBar"><i></i></div>
                         </div>
@@ -1011,7 +1011,7 @@
                     </div>
                     <div class="op-row">
                         <div class="op-info">
-                            <div class="op-title">Recitation audio <span style="font-weight:400;color:#BDBDBD;">(Qari Shakir Qasmi)</span></div>
+                            <div class="op-title">Recitation audio <span style="font-weight:400;color:#FFFFFF;">(Qari Shakir Qasmi)</span></div>
                             <div class="op-status" id="opAudioStatus">Checking…</div>
                             <div class="op-bar" id="opAudioBar"><i></i></div>
                         </div>
@@ -2699,7 +2699,7 @@
             if (!mapEl) return;
 
             if (typeof L === 'undefined') {
-                mapEl.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#D4D4D4;font-size:12px;padding:12px;text-align:center;">Map failed to load — check your connection and reopen the Qibla Finder.</div>';
+                mapEl.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#FFFFFF;font-size:12px;padding:12px;text-align:center;">Map failed to load — check your connection and reopen the Qibla Finder.</div>';
                 return;
             }
 
@@ -3702,7 +3702,7 @@
             try { await Promise.all([document.fonts.load('60px Amiri'), document.fonts.load('italic 40px "Instrument Serif"'), document.fonts.load('600 28px Inter'), document.fonts.load('700 40px "Space Grotesk"')]); } catch {}
             const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
             const ctx = cv.getContext('2d');
-            const GREEN = '#2DD4BF', BRASS = '#A9812E', INK = '#FFFFFF', SOFT = '#D4D4D4';
+            const GREEN = '#2DD4BF', BRASS = '#A9812E', INK = '#FFFFFF', SOFT = '#FFFFFF';
             const bg = ctx.createLinearGradient(0, 0, 0, H);
             bg.addColorStop(0, '#000000'); bg.addColorStop(1, '#0B0B0B');
             ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
@@ -3799,7 +3799,7 @@
     background:#0B0B0B;border:1px solid var(--line-color, #2A2A2A);border-radius:16px;
     box-shadow:0 12px 28px rgba(20,184,166,0.12);transition:max-height .22s ease,opacity .18s ease;padding:0 6px;z-index:60}
   .bmet-nav-launcher.open #bmet-launcher-panel{max-height:420px;opacity:1;pointer-events:auto;padding:10px 6px}
-  .bmet-launcher-title{color:#A3A3A3;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px 8px;font-weight:600}
+  .bmet-launcher-title{color:#FFFFFF;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px 8px;font-weight:600}
   .bmet-launcher-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}
   .bmet-launcher-item{display:flex;align-items:center;gap:8px;padding:8px;border-radius:10px;text-decoration:none;
     color:#FFFFFF;font-size:12px;line-height:1.2;transition:background .12s ease}
