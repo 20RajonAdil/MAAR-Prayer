@@ -4,26 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#04170F">
-<title>404 • Page not found — BMet Prayer</title>
-<link rel="icon" href="/BMet-Prayer-web/favicon-32x32.png">
+<meta name="theme-color" content="#000000">
+<title>404 • Page not found — MAAR Prayer</title>
 <link rel="stylesheet" href="/BMet-Prayer-web/vendor/fonts/fonts.css">
 <style>
-  :root{--green:#0E4B3A;--deep:#04170F;--mid:#0A3A2D;--gold:#D4A93C;--gold2:#F0CD6E;--paper:#F3F1E6;--fs:clamp(104px,22vw,250px)}
+  :root{--green:#0F766E;--deep:#000000;--mid:#04201E;--gold:#D4A93C;--gold2:#F0CD6E;--paper:#FFFFFF;--fs:clamp(104px,22vw,250px)}
   *{box-sizing:border-box}
   html,body{margin:0;height:100%;background:var(--deep);color:var(--paper);font-family:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:hidden}
   #root{min-height:100vh;min-height:100dvh}
   .sky{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;
-       background:radial-gradient(ellipse 80% 60% at 50% 42%,#10604A 0%,var(--mid) 42%,var(--deep) 100%)}
+       background:radial-gradient(ellipse 80% 60% at 50% 42%,#0F766E 0%,var(--mid) 42%,var(--deep) 100%)}
   /* stars */
   .star{position:absolute;border-radius:50%;background:#fff;animation:twinkle var(--d,4s) ease-in-out var(--l,0s) infinite;opacity:.8}
   .star.gold{background:var(--gold2)}
   @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
   /* small orbs */
-  .orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 35%,#cfe3d8,#6f9a88);box-shadow:0 0 0 10px rgba(207,227,216,.05),0 0 0 22px rgba(207,227,216,.04),0 0 50px rgba(207,227,216,.18);animation:bob 9s ease-in-out infinite}
+  .orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 35%,#99F6E4,#14B8A6);box-shadow:0 0 0 10px rgba(207,227,216,.05),0 0 0 22px rgba(207,227,216,.04),0 0 50px rgba(207,227,216,.18);animation:bob 9s ease-in-out infinite}
   @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
   /* clouds */
-  .cloud{position:absolute;height:12px;border-radius:12px;background:#5E8A78;opacity:.38;animation:drift var(--s,60s) linear var(--o,0s) infinite}
+  .cloud{position:absolute;height:12px;border-radius:12px;background:#0F766E;opacity:.38;animation:drift var(--s,60s) linear var(--o,0s) infinite}
   .cloud::before,.cloud::after{content:"";position:absolute;height:12px;border-radius:12px;background:inherit}
   .cloud::before{width:55%;left:12%;top:-18px}.cloud::after{width:40%;left:38%;top:18px}
   @keyframes drift{from{transform:translateX(-35vw)}to{transform:translateX(135vw)}}
@@ -86,7 +85,7 @@
 </head>
 <body>
 <div id="root"></div>
-<noscript><h1>404 — Page not found</h1><p><a href="https://20rajonadil.github.io/BMet-Prayer-web">Go to BMet Prayer</a></p></noscript>
+<noscript><h1>404 — Page not found</h1><p><a href="https://20rajonadil.github.io/BMet-Prayer-web">Go to MAAR Prayer</a></p></noscript>
 <script src="/BMet-Prayer-web/vendor/react.production.min.js"></script>
 <script src="/BMet-Prayer-web/vendor/react-dom.production.min.js"></script>
 <script>
@@ -190,8 +189,7 @@
         h('div', { className: 'orb', style: { width: 44, height: 44, right: '8%', top: '38%', animationDelay: '-4s' } }),
         h(Clouds)),
       h('header', null,
-        h('img', { src: '/BMet-Prayer-web/bmet-logo.png', alt: 'BMet Prayer logo' }),
-        h('div', null, h('b', null, 'BMet ', h('span', null, 'Prayer')), h('small', null, 'Inspiring Futures')),
+        h('div', null, h('b', null, 'MAAR ', h('span', null, 'Prayer'))),
         h('span', { className: 'tag' }, 'Error 404')),
       h('main', null,
         h('div', { className: 'stage par', style: layer(10) },
@@ -202,11 +200,11 @@
         h(Typewriter, { text: MESSAGE }),
         h('p', { className: 'lead' }, 'The page you’re looking for doesn’t exist or may have been moved. Let’s get you back to ', h('b', null, 'prayer times'), ', the ', h('b', null, 'Qur’an'), ' and ', h('b', null, 'Jumu’ah information'), '.'),
         h('div', { className: 'actions' },
-          h('a', { className: 'btn primary', href: HOME + '/' }, '🕌 Back to BMet Prayer'),
+          h('a', { className: 'btn primary', href: HOME + '/' }, '🕌 Back to MAAR Prayer'),
           h('button', { className: 'btn ghost', type: 'button', onClick: function () { if (history.length > 1) history.back(); else location.href = HOME + '/'; } }, '← Go back')),
         h('div', { className: 'linkbox' }, h('small', null, 'Original website link'), h(CopyLink)),
         h('div', { className: 'lost' }, 'You tried to open: ', h('code', null, path))),
-      h('footer', null, '© 2026 AdilMAAR • BMet Prayer • All rights reserved'));
+      h('footer', null, '© 2026 AdilMAAR • MAAR Prayer • All rights reserved'));
   }
 
   ReactDOM.createRoot(document.getElementById('root')).render(h(App));

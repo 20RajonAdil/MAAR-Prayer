@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Rewritten sitemap for BMet-Prayer-web.
+  Sitemap for MAAR Prayer.
   Note: Many search engines (including Google) ignore URL fragments (#...). If you want each section indexed separately,
   consider providing distinct server-side URLs (e.g. /prayer-times/, /quran/, /events/) or prerendered pages for those sections.
 -->

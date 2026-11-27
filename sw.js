@@ -1,4 +1,4 @@
-/* BMet Prayer — Service Worker
+/* MAAR Prayer — Service Worker
    Scope: full offline support (the app shell, icons, map code and fonts are
    saved on first visit), prayer-time notifications, and the real fetch
    handling Chrome requires to consider this site "installable" (the automatic
@@ -30,7 +30,7 @@
 const NOTIFIED_STORE = 'bmet-notified-store';
 const SETTINGS_STORE = 'bmet-settings-store';
 const DB_NAME = 'bmet-prayer-db';
-const SHELL_CACHE = 'bmet-shell-v7';      // the app itself (HTML, icons, images, CSS)
+const SHELL_CACHE = 'bmet-shell-v8';      // the app itself (HTML, icons, images, CSS)
 const RUNTIME_CACHE = 'bmet-runtime-v4';  // other same-origin files, refreshed whenever online
 const CDN_CACHE = 'bmet-cdn-v3';          // Font Awesome, Leaflet, Google Fonts
 const DATA_CACHE = 'bmet-data-v1';
@@ -46,18 +46,7 @@ const SHELL_FILES = [
     './index.html',
     './manifest.json',
     './tailwind.css',
-    './bmet-logo.png',
-    './icon-192.png',
-    './icon-512.png',
-    './apple-touch-icon.png',
-    './favicon.ico',
-    './favicon-32x32.png',
-    './favicon-16x16.png',
-    './Talha.png',
-    './adil.png',
-    './picture2.jpg',
     './404.html',
-    './picture1.jpg',
     './vendor/fontawesome/css/all.min.css',
     './vendor/fontawesome/webfonts/fa-brands-400.woff2',
     './vendor/fontawesome/webfonts/fa-regular-400.woff2',
@@ -441,8 +430,6 @@ async function checkAndNotify() {
             if (diffMin >= 0 && diffMin <= 15) {
                 await self.registration.showNotification(`${name} — MAAR Prayer Reminder`, {
                     body: `${PRAYER_MESSAGES[name] || ''} (${raw})`,
-                    icon: 'icon-192.png',
-                    badge: 'icon-192.png',
                     tag: 'bmet-prayer-' + name,
                     renotify: false,
                     silent: false,
