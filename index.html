@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#000000">
+    <meta name="theme-color" content="#0b0b0b">
     <title>MAAR Prayer • Live Prayer Times & Qur'an</title>
     <meta name="description" content="Live, accurate prayer times — Fajr, Dhuhr/Jumu'ah, Asr, Maghrib and Isha, plus a full Qur'an reader with translations in 10+ languages and recitation by Qari Shakir Qasmi.">
     <meta name="keywords" content="MAAR Prayer, prayer times, Muslim prayer times, Jumu'ah times, salah times, Quran reader, Qari Shakir Qasmi">
@@ -89,12 +89,12 @@
         .op-info { flex:1 1 240px; min-width:0; }
         .op-title { font-weight:600; font-size:14px; color:#FFFFFF; }
         .op-status { font-size:12px; color:#FFFFFF; margin-top:2px; }
-        .op-status.ok { color:#2DD4BF; font-weight:600; }
+        .op-status.ok { color:#E8505F; font-weight:600; }
         .op-bar { height:6px; border-radius:999px; background:#1A1A1A; overflow:hidden; margin-top:8px; display:none; }
-        .op-bar > i { display:block; height:100%; width:0; background:linear-gradient(90deg,#0F766E,#A9812E); transition:width .2s; }
+        .op-bar > i { display:block; height:100%; width:0; background:linear-gradient(90deg,#8B0D1A,#A9812E); transition:width .2s; }
         .op-btns { display:flex; gap:8px; flex-wrap:wrap; }
         .op-btn { padding:9px 16px; border-radius:999px; font-size:13px; font-weight:600; border:1px solid #2A2A2A; background:#0B0B0B; color:#FFFFFF; cursor:pointer; }
-        .op-btn.primary { background:#0F766E; color:#FFFFFF; border-color:#14B8A6; }
+        .op-btn.primary { background:#8B0D1A; color:#FFFFFF; border-color:#CF3342; }
         .op-btn.danger { color:#9A3B2B; }
         .op-btn:disabled { opacity:.55; cursor:default; }
         .op-foot { font-size:11px; color:#FFFFFF; margin-top:8px; }
@@ -102,8 +102,8 @@
         /* Subtle "living" glow on the live countdown */
         #countdown-timer { animation: countdownGlow 3.2s ease-in-out infinite; }
         @keyframes countdownGlow {
-            0%, 100% { text-shadow: 0 0 0 rgba(20,184,166,0); }
-            50% { text-shadow: 0 0 16px rgba(20,184,166,0.22); }
+            0%, 100% { text-shadow: 0 0 0 rgba(207,51,66,0); }
+            50% { text-shadow: 0 0 16px rgba(207,51,66,0.22); }
         }
 
         /* Slow gold sheen sweeping across the prayer name — a signature
@@ -173,9 +173,9 @@
             transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
         }
         .prayer-tile.is-current {
-            background: linear-gradient(160deg, #0F766E, #0B4F4A);
+            background: linear-gradient(160deg, #8B0D1A, #0B4F4A);
             color: #FFFFFF;
-            border-color: #0F766E;
+            border-color: #8B0D1A;
             box-shadow: 0 20px 35px -16px rgba(10,52,42,0.55);
         }
         .prayer-tile.is-next {
@@ -211,8 +211,8 @@
         .location-label { transition: all 0.2s ease; }
 
         .madhab-btn.active-hanafi {
-            background: #0F766E !important;
-            border-color: #0F766E !important;
+            background: #8B0D1A !important;
+            border-color: #8B0D1A !important;
             color: #FFFFFF !important;
         }
 
@@ -301,7 +301,7 @@
         .surah-card .num {
             display: inline-flex; align-items: center; justify-content: center;
             width: 26px; height: 26px; border-radius: 50%;
-            background: #0B2B29; color: #2DD4BF; font-size: 11px; font-weight: 600; margin-right: 6px;
+            background: #2A0A0F; color: #E8505F; font-size: 11px; font-weight: 600; margin-right: 6px;
         }
         .surah-card .ar { float: right; font-family: var(--arabic-font); color: #FFFFFF; font-size: 18px; }
         .surah-card .en { font-size: 13px; font-weight: 600; margin-top: 6px; color: #FFFFFF; }
@@ -314,10 +314,10 @@
         .reader-loading { text-align: center; padding: 40px 10px; color: #FFFFFF; }
 
         .bismillah-banner {
-            text-align: center; background: #0B2B29; border: 1px solid rgba(20,184,166,0.15);
+            text-align: center; background: #2A0A0F; border: 1px solid rgba(207,51,66,0.15);
             border-radius: 1rem; padding: 18px; margin-bottom: 16px;
         }
-        .bismillah-banner .ar { font-family: var(--arabic-font); font-size: 26px; color: #2DD4BF; margin-bottom: 6px; }
+        .bismillah-banner .ar { font-family: var(--arabic-font); font-size: 26px; color: #E8505F; margin-bottom: 6px; }
         .bismillah-banner .tr { font-size: 13px; color: #FFFFFF; }
 
         .ayah {
@@ -341,8 +341,8 @@
 
         .resume-banner {
             display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
-            background: #0B2B29; border: 1px solid rgba(20,184,166,0.2); border-radius: 999px;
-            padding: 10px 18px; margin-bottom: 16px; cursor: pointer; font-size: 14px; color: #2DD4BF;
+            background: #2A0A0F; border: 1px solid rgba(207,51,66,0.2); border-radius: 999px;
+            padding: 10px 18px; margin-bottom: 16px; cursor: pointer; font-size: 14px; color: #E8505F;
         }
 
         .bm-empty { text-align: center; padding: 30px 10px; color: #FFFFFF; }
@@ -357,7 +357,7 @@
 
         .qm-promo {
             display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-            background: linear-gradient(135deg, #0B2B29, #2A2210);
+            background: linear-gradient(135deg, #2A0A0F, #2A2210);
             border: 1px solid rgba(169,129,46,0.25); border-radius: 1rem; padding: 12px 16px; font-size: 13px; color: #FFFFFF;
         }
         .qm-promo a { color: #A9812E; font-weight: 600; text-decoration: underline; }
@@ -399,7 +399,7 @@
         @media (min-width: 640px) {
             .bmet-nav-buttons { width: auto; justify-content: flex-end; gap: 12px; }
         }
-        .bmet-nav-buttons button[onclick="openQiblaCompass()"]:hover { background: rgba(20,184,166,0.15); }
+        .bmet-nav-buttons button[onclick="openQiblaCompass()"]:hover { background: rgba(207,51,66,0.15); }
 
         /* ---- Qibla Finder (map-based) ----
            A Leaflet map centred on the user, the Kaaba, and the great-circle
@@ -447,7 +447,7 @@
         .qibla-user-dot {
             position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
             width: 16px; height: 16px; border-radius: 50%; z-index: 2;
-            background: #0F766E; border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+            background: #8B0D1A; border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.5);
         }
         .qibla-heading-cone {
             position: absolute; left: 0; top: 0; width: 90px; height: 90px;
@@ -464,10 +464,10 @@
         }
         .qibla-heading-toggle {
             display: inline-flex; align-items: center; gap: 6px; margin-top: 8px;
-            font-size: 11px; color: #2DD4BF; background: #0B2B29; border-radius: 999px;
+            font-size: 11px; color: #E8505F; background: #2A0A0F; border-radius: 999px;
             padding: 5px 12px; font-weight: 600;
         }
-        .qibla-heading-toggle:hover { background: #0B2B29; }
+        .qibla-heading-toggle:hover { background: #2A0A0F; }
         @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
         /* ---- Get the App section ---- */
@@ -479,11 +479,11 @@
         .app-download-btn i { font-size: 22px; }
         .app-download-btn-eyebrow { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.4px; opacity: 0.8; }
         .app-download-btn-title { display: block; font-weight: 700; font-size: 14px; font-family: 'Space Grotesk', sans-serif; }
-        .app-download-android { background: #0F766E; color: #FFFFFF; }
+        .app-download-android { background: #8B0D1A; color: #FFFFFF; }
         .app-download-ios { background: #1A1A1A; color: #FFFFFF; border: none; cursor: pointer; }
         .ios-step-num {
             flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%;
-            background: #0B2B29; color: #2DD4BF; font-weight: 700; font-size: 12px;
+            background: #2A0A0F; color: #E8505F; font-weight: 700; font-size: 12px;
             display: flex; align-items: center; justify-content: center;
         }
         .app-download-header {
@@ -516,7 +516,7 @@
             background: conic-gradient(from var(--glow-angle, 0deg),
                 transparent 0%, transparent 76%,
                 rgba(169,129,46,0.9) 85%,
-                rgba(20,184,166,0.8) 92%,
+                rgba(207,51,66,0.8) 92%,
                 transparent 100%);
             -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
             -webkit-mask-composite: xor;
@@ -565,19 +565,19 @@
     
         /* ---------- Ayah of the day (ported from Quran MAAR, styled for MAAR) ---------- */
         .ay-card{position:relative;width:100%;display:flex;flex-direction:column;justify-content:center;padding:30px clamp(18px,3.5vw,34px) 28px;text-align:center;overflow:hidden;color:#FFFFFF;font-family:Inter,sans-serif;border-radius:1.5rem;}
-        .ay-card::before{content:'';position:absolute;inset:0 0 auto 0;height:130px;background:radial-gradient(120% 100% at 50% 0,rgba(20,184,166,.10),transparent 70%);pointer-events:none;}
+        .ay-card::before{content:'';position:absolute;inset:0 0 auto 0;height:130px;background:radial-gradient(120% 100% at 50% 0,rgba(207,51,66,.10),transparent 70%);pointer-events:none;}
         .ay-top{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;margin:0 0 16px;}
         .ay-eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:.18em;color:#A9812E;}
         .ay-line{width:18px;height:1px;background:#A9812E;display:inline-block;}
         .ay-ref{font-size:12px;color:#FFFFFF;letter-spacing:.04em;}
         #ay-body,.ay-center{position:relative;z-index:1;}
-        .ay-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:clamp(23px,2.6vw,30px);line-height:2.1;color:#2DD4BF;margin:0 auto 12px;}
+        .ay-ar{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:clamp(23px,2.6vw,30px);line-height:2.1;color:#E8505F;margin:0 auto 12px;}
         .ay-en{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(17px,1.7vw,20px);line-height:1.55;color:#FFFFFF;margin:0 auto 20px;padding-top:14px;border-top:1px solid #2A2A2A;}
         .ay-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;}
         .ay-btn{display:inline-flex;align-items:center;gap:8px;font:500 13.5px Inter,sans-serif;padding:10px 18px;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:background-color .2s,transform .2s;}
         .ay-btn:hover{transform:translateY(-1px);}
         .ay-btn:disabled{opacity:.6;cursor:wait;}
-        .ay-btn-green{background:#0F766E;color:#FFFFFF;}
+        .ay-btn-green{background:#8B0D1A;color:#FFFFFF;}
         .ay-btn-green:hover{background:#0B4F4A;}
         .ay-btn-brass{background:#2A2210;border-color:rgba(169,129,46,.3);color:#A9812E;}
         .ay-btn-brass:hover{background:rgba(169,129,46,.18);}
@@ -586,7 +586,7 @@
         .ay-msg{font-size:12.5px;color:#FFFFFF;width:100%;min-height:1em;}
         .ay-center{padding:30px 10px;display:flex;flex-direction:column;align-items:center;gap:14px;font-size:14px;color:#FFFFFF;}
         .ay-center[hidden],#ay-body[hidden]{display:none;}
-        .ay-spinner{width:28px;height:28px;border-radius:50%;border:3px solid #2A2A2A;border-top-color:#14B8A6;animation:aySpin .8s linear infinite;}
+        .ay-spinner{width:28px;height:28px;border-radius:50%;border:3px solid #2A2A2A;border-top-color:#CF3342;animation:aySpin .8s linear infinite;}
         @keyframes aySpin{to{transform:rotate(360deg)}}
 
 /* ======== App-style layout: one centred column + bottom tab bar ======== */
@@ -595,15 +595,15 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
 .max-w-screen-xl { max-width: 680px !important; }
 @media (min-width: 700px) { .hero-wrap { margin-left: auto; margin-right: auto; } }
 .site-nav { background: rgba(0,0,0,0.85) !important; }
-.hero-wrap { margin: 16px 12px 0; max-width: 648px; width: auto; border-radius: 32px; border: 1px solid rgba(20,184,166,0.35);
-    background: radial-gradient(120% 90% at 50% 0%, rgba(20,184,166,0.28) 0%, rgba(15,118,110,0.10) 45%, #050505 100%);
-    box-shadow: 0 30px 60px -30px rgba(20,184,166,0.45); }
+.hero-wrap { margin: 16px 12px 0; max-width: 648px; width: auto; border-radius: 32px; border: 1px solid rgba(207,51,66,0.35);
+    background: radial-gradient(120% 90% at 50% 0%, rgba(207,51,66,0.28) 0%, rgba(179,32,47,0.10) 45%, #050505 100%);
+    box-shadow: 0 30px 60px -30px rgba(207,51,66,0.45); }
 .hero-wrap .max-w-screen-xl { padding-top: 28px !important; padding-bottom: 24px !important; }
 .hero-main #next-prayer-name { font-size: clamp(3rem, 15vw, 5rem) !important; }
 .hero-main .countdown { font-size: clamp(2.4rem, 12vw, 3.6rem) !important; letter-spacing: 0.02em; }
 #prayer-times-list .prayer-tile { flex-direction: row !important; justify-content: space-between !important;
     align-items: center !important; text-align: left !important; padding: 14px 20px !important; border-radius: 18px !important; gap: 12px; }
-#prayer-times-list .prayer-tile.is-next { border-color: #14B8A6 !important; box-shadow: 0 0 0 1px #14B8A6, 0 14px 30px -18px rgba(20,184,166,0.7); }
+#prayer-times-list .prayer-tile.is-next { border-color: #CF3342 !important; box-shadow: 0 0 0 1px #CF3342, 0 14px 30px -18px rgba(207,51,66,0.7); }
 .tile-card { border-radius: 28px !important; }
 .tile-card:hover { transform: none; box-shadow: none; }
 #tabbar { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(10px + env(safe-area-inset-bottom, 0px));
@@ -614,8 +614,10 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
     border: 0; background: none; color: #FFFFFF; font: inherit; font-size: 11px; font-weight: 500; border-radius: 20px; cursor: pointer;
     text-decoration: none; opacity: .75; transition: background .2s, opacity .2s; }
 #tabbar i { font-size: 18px; }
-#tabbar .on { background: rgba(20,184,166,0.22); opacity: 1; color: #2DD4BF; }
+#tabbar .on { background: rgba(207,51,66,0.22); opacity: 1; color: #E8505F; }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="maar-theme.css?v=1">
 </head>
 <body class="bg-paper text-ink">
 
@@ -735,10 +737,10 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
     <!-- Hero -->
     <div id="home" class="hero-wrap relative overflow-hidden">
         <div class="hero-stars" aria-hidden="true">
-            <svg width="140" height="140" viewBox="0 0 100 100" style="top:-30px; left:-20px; opacity:0.08;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#2DD4BF" stroke-width="1.4"/></svg>
+            <svg width="140" height="140" viewBox="0 0 100 100" style="top:-30px; left:-20px; opacity:0.08;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#E8505F" stroke-width="1.4"/></svg>
             <svg width="90" height="90" viewBox="0 0 100 100" style="top:60px; right:6%; opacity:0.10;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#A9812E" stroke-width="1.4"/></svg>
-            <svg width="200" height="200" viewBox="0 0 100 100" style="bottom:-60px; left:20%; opacity:0.05;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#2DD4BF" stroke-width="1.2"/></svg>
-            <svg width="70" height="70" viewBox="0 0 100 100" style="bottom:10%; right:18%; opacity:0.09;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#2DD4BF" stroke-width="1.4"/></svg>
+            <svg width="200" height="200" viewBox="0 0 100 100" style="bottom:-60px; left:20%; opacity:0.05;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#E8505F" stroke-width="1.2"/></svg>
+            <svg width="70" height="70" viewBox="0 0 100 100" style="bottom:10%; right:18%; opacity:0.09;"><path d="M 50.0,4.0 L 57.3,32.4 L 82.5,17.5 L 67.6,42.7 L 96.0,50.0 L 67.6,57.3 L 82.5,82.5 L 57.3,67.6 L 50.0,96.0 L 42.7,67.6 L 17.5,82.5 L 32.4,57.3 L 4.0,50.0 L 32.4,42.7 L 17.5,17.5 L 42.7,32.4 Z" fill="none" stroke="#E8505F" stroke-width="1.4"/></svg>
         </div>
 
         <div class="max-w-screen-xl mx-auto px-4 sm:px-6 pt-12 pb-8 relative z-10">
@@ -2117,7 +2119,7 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
                     }
 
                     isLoadingPrayerTimes = false;
-                    console.log('%c[MAAR] Prayer times loaded successfully', 'color:#2DD4BF');
+                    console.log('%c[MAAR] Prayer times loaded successfully', 'color:#E8505F');
                 } else {
                     throw new Error("Invalid API response");
                 }
@@ -3364,7 +3366,7 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
                 }
             });
 
-            console.log('%c[MAAR] Prayer Time website ready with location support!', 'color:#2DD4BF');
+            console.log('%c[MAAR] Prayer Time website ready with location support!', 'color:#E8505F');
         }
 
         window.onload = initializeWebsite;
@@ -3729,18 +3731,18 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
             try { await Promise.all([document.fonts.load('60px Amiri'), document.fonts.load('italic 40px "Instrument Serif"'), document.fonts.load('600 28px Inter'), document.fonts.load('700 40px "Space Grotesk"')]); } catch {}
             const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
             const ctx = cv.getContext('2d');
-            const GREEN = '#2DD4BF', BRASS = '#A9812E', INK = '#FFFFFF', SOFT = '#FFFFFF';
+            const GREEN = '#E8505F', BRASS = '#A9812E', INK = '#FFFFFF', SOFT = '#FFFFFF';
             const bg = ctx.createLinearGradient(0, 0, 0, H);
             bg.addColorStop(0, '#000000'); bg.addColorStop(1, '#0B0B0B');
             ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
             const glow = ctx.createRadialGradient(W / 2, 330, 20, W / 2, 330, 640);
-            glow.addColorStop(0, 'rgba(20,184,166,.12)'); glow.addColorStop(1, 'rgba(20,184,166,0)');
+            glow.addColorStop(0, 'rgba(207,51,66,.12)'); glow.addColorStop(1, 'rgba(207,51,66,0)');
             ctx.fillStyle = glow; ctx.fillRect(0, 0, W, H);
             // mihrab arch outline (brass)
             ctx.strokeStyle = 'rgba(169,129,46,.55)'; ctx.lineWidth = 3;
             const ax = 70, ay = 70, aw = W - 140, ah = H - 140, ar = aw / 2;
             ctx.beginPath(); ctx.moveTo(ax, ay + ah); ctx.lineTo(ax, ay + ar); ctx.arc(W / 2, ay + ar, ar, Math.PI, 0); ctx.lineTo(ax + aw, ay + ah); ctx.stroke();
-            ctx.strokeStyle = 'rgba(20,184,166,.18)'; ctx.lineWidth = 2;
+            ctx.strokeStyle = 'rgba(207,51,66,.18)'; ctx.lineWidth = 2;
             ctx.beginPath(); ctx.moveTo(ax + 18, ay + ah - 18); ctx.lineTo(ax + 18, ay + ar); ctx.arc(W / 2, ay + ar, ar - 18, Math.PI, 0); ctx.lineTo(ax + aw - 18, ay + ah - 18); ctx.stroke();
 
             ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
@@ -3824,7 +3826,7 @@ body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
   .bmet-nav-launcher{position:relative}
   #bmet-launcher-panel{position:absolute;top:48px;right:0;left:auto;width:250px;max-width:calc(100vw - 24px);max-height:0;overflow:hidden;opacity:0;pointer-events:none;
     background:#0B0B0B;border:1px solid var(--line-color, #2A2A2A);border-radius:16px;
-    box-shadow:0 12px 28px rgba(20,184,166,0.12);transition:max-height .22s ease,opacity .18s ease;padding:0 6px;z-index:60}
+    box-shadow:0 12px 28px rgba(207,51,66,0.12);transition:max-height .22s ease,opacity .18s ease;padding:0 6px;z-index:60}
   .bmet-nav-launcher.open #bmet-launcher-panel{max-height:420px;opacity:1;pointer-events:auto;padding:10px 6px}
   .bmet-launcher-title{color:#FFFFFF;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px 8px;font-weight:600}
   .bmet-launcher-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}

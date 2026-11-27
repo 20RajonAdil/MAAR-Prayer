@@ -1,0 +1,41 @@
+/* MAAR Prayer — design layer matching Quran MAAR (black, crimson, off-white, mihrab arches) */
+:root{--bg:#0b0b0b;--bg-soft:#121010;--ink:#f5f2ed;--muted:#a29c95;--crimson:#cf3342;--crimson-hi:#e8505f;--deep:#4a0b14;
+--line:rgba(245,242,237,.10);--card:rgba(245,242,237,.035);--card-hi:rgba(245,242,237,.065);--ease:cubic-bezier(.22,.68,.18,1)}
+html{background:var(--bg)}
+body{font-family:'Plus Jakarta Sans','Inter',system-ui,sans-serif;background:radial-gradient(900px 480px at 50% -80px,rgba(179,32,47,.20),transparent 70%),var(--bg)!important;color:var(--ink);-webkit-font-smoothing:antialiased;padding-bottom:96px}
+.font-display,h1,h2,h3{font-family:'Instrument Serif',Georgia,serif!important;font-weight:400!important;letter-spacing:0!important}
+h2.font-display,section h2,#prayer-times h2,#quran-section h2{font-style:italic;font-size:clamp(28px,5vw,38px)}
+.bmet-keep.font-display{font-family:'Instrument Serif',serif!important;font-style:italic;font-weight:400!important;font-size:24px}
+/* nav */
+.site-nav{background:rgba(11,11,11,.82)!important;backdrop-filter:blur(18px) saturate(1.2);border-bottom:1px solid var(--line)!important}
+.site-nav button.rounded-full,.site-nav a.rounded-full{background:var(--card)!important;border:1px solid var(--line)!important;color:var(--ink)!important}
+.site-nav button.rounded-full:hover,.site-nav a.rounded-full:hover{border-color:rgba(207,51,66,.5)!important;background:var(--card-hi)!important}
+/* hero = mihrab arch */
+.hero-wrap{max-width:560px!important;margin:20px auto 0!important;border-radius:280px 280px 28px 28px!important;border:1px solid rgba(207,51,66,.35)!important;
+background:linear-gradient(180deg,rgba(139,13,26,.38),rgba(18,16,16,.92) 62%)!important;box-shadow:0 40px 90px -40px rgba(179,32,47,.55),inset 0 1px 0 rgba(245,242,237,.08)}
+.hero-wrap .max-w-screen-xl{padding-top:64px!important;padding-bottom:28px!important}
+#countdown-timer{font-family:'Instrument Serif',serif!important;font-weight:400!important;font-size:clamp(52px,14vw,76px)!important;color:var(--ink)!important;font-variant-numeric:tabular-nums;line-height:1}
+#next-prayer-name{font-family:'Instrument Serif',serif!important;font-style:italic;color:var(--crimson-hi)!important;font-size:clamp(40px,10vw,56px)!important}
+/* sections + cards */
+#prayer-times,#quran-section{max-width:760px!important}
+.surah-card,#prayer-times-list>*,.card{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:22px!important;color:var(--ink)!important;transition:transform .35s var(--ease),border-color .35s,background .35s}
+.surah-card{border-radius:80px 80px 18px 18px!important;padding-top:20px!important;text-align:left}
+.surah-card:hover,#prayer-times-list>*:hover{transform:translateY(-3px);border-color:rgba(207,51,66,.55)!important;background:var(--card-hi)!important}
+.surah-card .num{background:rgba(207,51,66,.16)!important;color:var(--crimson-hi)!important;border:1px solid rgba(207,51,66,.4)!important}
+.surah-card .ar{color:var(--ink)!important;font-size:22px!important}
+.surah-card .meta{color:var(--muted)!important}
+#prayer-times-list>.is-next,#prayer-times-list>.next,#prayer-times-list>[class*="border-green"]{border-color:var(--crimson)!important;background:rgba(179,32,47,.14)!important}
+/* buttons */
+.bg-green,button.bg-green,a.bg-green{background:linear-gradient(135deg,#a3111f,#8b0d1a)!important;color:var(--ink)!important;box-shadow:0 10px 30px -12px rgba(179,32,47,.6)}
+input,select{background:var(--card)!important;border:1px solid var(--line)!important;color:var(--ink)!important;border-radius:999px!important}
+input:focus,select:focus{outline:none;border-color:var(--crimson)!important}
+/* modals */
+#timetable-modal>div,#qibla-modal>div,#reminder-modal>div,#ios-install-modal>div{background:var(--bg-soft)!important;border:1px solid var(--line)!important;border-radius:28px!important;color:var(--ink)}
+/* footer */
+footer.bg-green-deep{background:linear-gradient(180deg,#1a0508,#4a0b14)!important;border-top:1px solid rgba(207,51,66,.3)}
+/* bottom tab bar */
+#tabbar{background:rgba(18,16,16,.88)!important;backdrop-filter:blur(20px);border:1px solid var(--line)!important;border-radius:26px!important;box-shadow:0 20px 50px -20px #000;z-index:60}
+#tabbar a,#tabbar button{color:var(--muted)!important;border-radius:20px!important;font-weight:600}
+#tabbar .on{background:rgba(207,51,66,.2)!important;color:var(--crimson-hi)!important}
+::selection{background:rgba(207,51,66,.45)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
